@@ -1,0 +1,4 @@
+[submodule "Scripts/lua-in-lua"]
+	path = Scripts/lua-in-lua
+	url = https://github.com/Scrapy-Computers/lua-in-lua.git
+	branch = dev
