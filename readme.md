@@ -1,5 +1,5 @@
 # MultiLua a ScrapMechanic LuaMultithreading Proof of Concept
-This library is not meant to be used for production mods yet due to being unfinished/a proof of concept
+This library is not meant to be used for production mods yet due to being unfinished/a proof of concept that was thrown together in 4 hours.
 
 ## API
 The lib table:
@@ -17,7 +17,7 @@ env = sm.multilua.createThreadedEnv([[ print("Hello from thread", threadID) ]], 
 ```
 Params: 
 - Script - `string` - The string containing lua code to run
-- Data - `?any` - Gets passed to the thead under global of rootData (Optional)
+- Data - `?any` - Gets passed to the thead under global of workData (Optional)
 - Thread Limit - `?number` - The maximum amount of threads to run a script. (Optional) - (Defaults to `availableThreads`)
 
 Returns: 
